@@ -1,0 +1,10 @@
+{
+  "description": "KelasHub helps university students access course materials, submit assignments, and track grades, while giving instructors tools to manage courses and assess student work.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
